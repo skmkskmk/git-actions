@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1797957622348" clover="3.2.0">
-  <project timestamp="1797957622348" name="All files">
+<coverage generated="1797959765226" clover="3.2.0">
+  <project timestamp="1797959765226" name="All files">
     <metrics statements="19" coveredstatements="19" conditionals="10" coveredconditionals="10" methods="3" coveredmethods="3" elements="32" coveredelements="32" complexity="0" loc="19" ncloc="19" packages="1" files="1" classes="1"/>
     <file name="index.js" path="C:\programming\git-actions\index.js">
       <metrics statements="19" coveredstatements="19" conditionals="10" coveredconditionals="10" methods="3" coveredmethods="3"/>
