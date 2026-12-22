@@ -6,6 +6,6 @@ describe('GET /', () => {
     const response = await request(app).get('/');
 
     expect(response.status).toBe(200);
-    expect(response.text).toBe('Hello World1');
+    expect(response.text).toBe('Hello World');
   });
 });
