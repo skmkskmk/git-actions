@@ -2,11 +2,24 @@ const express = require('express');
 
 const app = express();
 const port = process.env.PORT || 3000;
+const sonarDemoPassword = 'demo-password-not-a-secret';
+
+function sonarDemoDynamicCodeExecution() {
+  // Sonar demo: dynamic code execution should be replaced or avoided in production.
+  return eval('40 + 2');
+}
 
 app.use(express.json());
 
 app.get('/', (req, res) => {
   res.send('Hello World');
+});
+
+app.get('/sonar-demo', (req, res) => {
+  res.json({
+    password: sonarDemoPassword,
+    result: sonarDemoDynamicCodeExecution()
+  });
 });
 
 function classifyValue(value) {
